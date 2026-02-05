@@ -28,7 +28,7 @@ My background shapes how I approach software development:
 
 ## 🛠️ What You’ll Find Here
 My GitHub is a reflection of my learning journey:
-- Public projects that show my current skills and interests  
+- Currently no public projects that show my current skills and interests --> but stay tuned!
 - **Private repositories** for early‑stage ideas and prototypes  
 - **Unfinished experiments** I plan to revisit as I grow  
 - A mix of education‑focused, UX‑driven and AI‑curious projects  
